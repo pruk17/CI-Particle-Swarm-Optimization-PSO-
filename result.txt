@@ -1,0 +1,34 @@
+ile/Particle_Swarm_Optimization/CI-Particle-Swarm-Optimization-PSO-/PSO_HW4_660610817.py
+
+=== Horizon: H+5days_120h (120 hours ahead) ===
+ -> Training config hidden_layers=[16], act=tanh
+    train_MAE=4.8048 | test_MAE=4.1219 | params=161
+ -> Training config hidden_layers=[32], act=tanh
+    train_MAE=4.7687 | test_MAE=4.1284 | params=321
+ -> Training config hidden_layers=[32, 16], act=tanh
+    train_MAE=4.8606 | test_MAE=4.2452 | params=833
+ -> Training config hidden_layers=[64, 32], act=tanh
+    train_MAE=4.8578 | test_MAE=4.3904 | params=2689
+Best for H+5days_120h: hidden_layers=(16,), act=tanh, test_MAE=4.1219
+
+=== Horizon: H+10days_240h (240 hours ahead) ===
+ -> Training config hidden_layers=[16], act=tanh
+    train_MAE=4.6978 | test_MAE=4.4710 | params=161
+ -> Training config hidden_layers=[32], act=tanh
+    train_MAE=4.7000 | test_MAE=4.3969 | params=321
+ -> Training config hidden_layers=[32, 16], act=tanh
+    train_MAE=4.7308 | test_MAE=4.8171 | params=833
+ -> Training config hidden_layers=[64, 32], act=tanh
+    train_MAE=4.7709 | test_MAE=4.6350 | params=2689
+Best for H+10days_240h: hidden_layers=(32,), act=tanh, test_MAE=4.3969
+
+=== Summary (sorted by test_MAE) ===
+      horizon hidden_layers  params_count  train_MAE  test_MAE  n_train  n_test
+H+10days_240h         (32,)           321   4.699977  4.396873     7555     840
+H+10days_240h         (16,)           161   4.697839  4.471003     7555     840
+H+10days_240h      (64, 32)          2689   4.770898  4.635027     7555     840
+H+10days_240h      (32, 16)           833   4.730843  4.817083     7555     840
+ H+5days_120h         (16,)           161   4.804801  4.121938     7654     851
+ H+5days_120h         (32,)           321   4.768746  4.128351     7654     851
+ H+5days_120h      (32, 16)           833   4.860590  4.245176     7654     851
+ H+5days_120h      (64, 32)          2689   4.857753  4.390419     7654     851
